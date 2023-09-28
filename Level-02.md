@@ -113,7 +113,7 @@ Once we follow the stream of our pcap file the filter `tcp.stream eq 0` is set. 
 
 ## Cloudshark
 
-The approach is almost identical to [Wireshark](https://github.com/hennneh/snow-crash/wiki/Level-02#get-password-with-wireshark), except that we work directly in the browser.
+The approach is almost identical to [Wireshark](https://github.com/Madasanya/snow-crash/wiki/Level-02#get-password-with-wireshark), except that we work directly in the browser.
 Upload file -> Analysis tools -> Follow Stream
 Filter conversations and change radio box to Hex dump leads to:
 
